@@ -1,0 +1,22 @@
+# Terraform local state files
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform lock file
+.terraform.lock.hcl
+
+# Terraform hidden directory
+.terraform/
+
+# Sensitive variables
+terraform.tfvars
+*.pem
+*.key
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+
